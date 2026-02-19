@@ -1,0 +1,24 @@
+docker -v
+//เช็คเวอร์ชั่น
+docker run hello world
+//ตรวจสอบดอกเก้อว่าทำงนได้ถูกต้องมั้ย
+docker ps --all
+//ตรวจสอบถึงสถานะของคอนเทนเนอร์ทั้งหมด
+docker images
+//ใช้คำสั่งตรวจสอบรายชื่ออิมเมจทั้งหมดในเครื่อง
+docker pull <images_name>
+docker creat images_name
+docker pull wordpress
+//ดึงอิมเมจของเวิร์ดเพรสลงมาในเครื่อง
+docker pull mysql:5.7
+//ดึงอิมเมจของ mysql เวอร์ชั่น 5.7 ลงมาในเครื่อง
+docker pull phpmyadmin/phpmyadmin
+//ดึงอิมเมจของ phpmyadmin ลงมาในเครื่อง
+docker network create <network_name>
+//สร้างเน็ตเวิร์คใหม่
+docker network ls
+//ตรวจสอบรายชื่อเน็ตเวิร์คทั้งหมดในเครื่อง
+docker run -d --name <container_name> --network <network_name> <image_name>
+//สร้างคอนเทนเนอร์ใหม่จากอิมเมจที่มีอยู่แล้ว และ  เชื่อมต่อกับเน็ตเวิร์คที่สร้างไว้
+docker run
+
